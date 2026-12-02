@@ -3,8 +3,8 @@
 Generalized spreading process on multitype networks via time-respecting weighted shortest
 paths, and an analytical metric for early superspreaders.
 
-> Tolić, D. (2026).
-> *An Analytical Metric for Early Superspreaders in Multitype Networks* (2027)
+> Tolic, D. (2026).
+> *An Analytical Metric for Early Superspreaders in Multitype Networks*
 > In preparation (see [NetSci2027 abstract](docs/NetSci2027abstract.pdf)).
 
 ![Multitype mapping](docs/MultitypeMapping.png)
