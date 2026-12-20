@@ -9,7 +9,7 @@ paths, and an analytical metric for early superspreaders.
 
 ![Multitype mapping](docs/MultitypeMapping.png)
 
-The code in python generalizes SpreadingMapping, the implementation based on
+The code in python implements generalized mapping, based on
 
 > Tolic, D., Kleineberg, K-K. & Antulov-Fantulin, N. (2018).
 > *Simulating SIR processes on networks using weighted shortest paths.*
